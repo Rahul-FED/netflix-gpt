@@ -1,4 +1,11 @@
-#features
+# Netflix gpt
+-create React App
+-configured TailwindCSS
+-Header
+-Login Form 
+
+
+# Features
 -sign In / Sign up Form
 -redirect to browse page
 -browse (after authentication)
